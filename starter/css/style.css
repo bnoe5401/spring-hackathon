@@ -174,14 +174,14 @@ main > section {
 
 /* L1: Track cards              My choice: ____flexbox____ */
 
-.track-grid .tracks {
+.track-grid {
 display: flex;
-flex-wrap: nowrap;
+flex-wrap: wrap;
 gap: 24px;
 }
 
-.track-grid .tracks > * {
-flex: 1;
+.track-grid > .track {
+flex: 1 1 100%;
 min-width: 0;
 }
 
@@ -198,7 +198,7 @@ gap: 16px;
 
 .winners-grid {
 display: grid;
-grid-template-columns: repeat(3, 1fr);
+grid-template-columns: repeat(2, 1fr);
 gap: 16px;
 }
 
@@ -222,12 +222,38 @@ flex: 0 0 auto;
    ========================================================== */
 
 /* M1: Flexible images */
-
+img {
+max-width: 100%;
+height: auto;
+max-width: 100%;
+height: auto;
+}
 
 /* M2: Track cards, mobile-first */
+@media (min-width: 600px) {
+  .track-grid > .track {
+    flex-basis: calc(50% - 12px);
+  }
+}
 
+@media (min-width: 900px) {
+  .track-grid > .track {
+    flex-basis: calc(25% - 18px);
+  }
+}
 
 /* M3: Gallery, mobile-first */
+@media (min-width: 600px) {
+  .winners-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .winners-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
 
 /* ==========================================================
