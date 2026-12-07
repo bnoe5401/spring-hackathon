@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- The viewport tag tells phones to use their real screen width (Part 2) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Web Design Club Spring Hackathon: tracks, schedule, past winners, and team registration.">
+  <title>Spring Hackathon | Web Design Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (Part 3: N1–N5) -->
+  <header class="site-header">
+    <div class="header-bar">
+      <a href="#top" class="logo">Spring Hackathon</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">&#9776; Menu</button>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="#top" class="current" aria-current="page">Home</a></li>
+        <li><a href="#tracks">Tracks</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#winners">Past Winners</a></li>
+        <li><a href="#register">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero: the banner image (Part 2: M1) -->
+    <section class="hero">
+      <h1>Spring Hackathon</h1>
+      <p class="hero-date">Saturday, March 14, in Room 214 and the Library</p>
+      <p>One day. Teams of two to four. Build something for your school.</p>
+      <img src="img/banner.svg" alt="Spring Hackathon banner with overlapping colored squares" class="banner" width="900" height="300">
+      <div class="hero-actions">
+        <a href="#register" class="btn btn-primary">Register your team</a>
+        <a href="#tracks" class="btn btn-secondary">See the tracks</a>
+      </div>
+    </section>
+
+    <!-- Tracks (Part 1: L1, Part 2: M2) -->
+    <section class="tracks" id="tracks">
+      <h2>Pick a Track</h2>
+      <div class="track-grid">
+        <article class="track">
+          <h3>Campus Life</h3>
+          <p>Make something that helps students find clubs, events, or a quiet place to study.</p>
+        </article>
+        <article class="track">
+          <h3>Accessibility</h3>
+          <p>Build a page that anyone can use with a keyboard, a screen reader, or a phone.</p>
+        </article>
+        <article class="track">
+          <h3>Games</h3>
+          <p>Create a browser game with HTML, CSS, and JavaScript. Keep it school-friendly.</p>
+        </article>
+        <article class="track">
+          <h3>Open Track</h3>
+          <p>Have an idea that doesn't fit? Pitch it to the judges in the morning.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Schedule (Part 1: L2) -->
+    <section class="schedule" id="schedule">
+      <h2>Schedule</h2>
+      <ul class="schedule-list">
+        <li><span class="time">8:00</span> <span class="event">Check-in and breakfast</span></li>
+        <li><span class="time">8:30</span> <span class="event">Opening and team pitches</span></li>
+        <li><span class="time">9:00</span> <span class="event">Hacking starts</span></li>
+        <li><span class="time">12:00</span> <span class="event">Lunch</span></li>
+        <li><span class="time">3:00</span> <span class="event">Code freeze</span></li>
+        <li><span class="time">3:15</span> <span class="event">Demos and judging</span></li>
+        <li><span class="time">4:30</span> <span class="event">Awards</span></li>
+      </ul>
+    </section>
+
+    <!-- Past winners gallery (Part 1: L3, Part 2: M3) -->
+    <section class="winners" id="winners">
+      <h2>Past Winners</h2>
+      <div class="winners-grid">
+        <figure class="tile">
+          <img src="img/art-1.svg" alt="Four nested colored squares" width="300" height="300">
+          <figcaption>Box Model Sunset</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-2.svg" alt="Three nested circles on navy" width="300" height="300">
+          <figcaption>Target Practice</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-3.svg" alt="Five vertical colored stripes" width="300" height="300">
+          <figcaption>Column Study</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-4.svg" alt="A three by three grid of rounded squares" width="300" height="300">
+          <figcaption>Nine Boxes</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-5.svg" alt="Two navy mountains under a yellow sun" width="300" height="300">
+          <figcaption>Snow Peak</figcaption>
+        </figure>
+        <figure class="tile">
+          <img src="img/art-6.svg" alt="Six rounded square outlines nested inside each other" width="300" height="300">
+          <figcaption>Ripple</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Register and sponsors (Part 1: L4) -->
+    <section class="register" id="register">
+      <h2>Register Your Team</h2>
+      <p>Sign up by March 6. Every team member needs a school email.</p>
+      <a href="#" class="btn btn-primary">Open the sign-up form</a>
+      <h3>Thanks to our sponsors</h3>
+      <div class="sponsor-row">
+        <div class="sponsor">Byte-Size Bakery</div>
+        <div class="sponsor">Gridline Print Shop</div>
+        <div class="sponsor">Flexbox Fitness</div>
+        <div class="sponsor">Pixel Pizza</div>
+        <div class="sponsor">Our PTO</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Design Club meets every Thursday after school in Room 214.</p>
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>

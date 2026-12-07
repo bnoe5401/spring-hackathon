@@ -1,0 +1,224 @@
+/* ==========================================================
+   Spring Hackathon: style.css
+   Review: Flexbox or Grid?  New: responsive design and navigation.
+   Follow the slides. Write each rule under its task comment.
+   ========================================================== */
+
+/* ---------- Provided styles: do not change these ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Calibri, Arial, sans-serif;
+  color: #1F3864;
+  background-color: #F4F7FD;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: Cambria, Georgia, serif;
+}
+
+main > section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 8px 16px 32px;
+}
+
+.site-header {
+  background-color: #1F3864;
+}
+
+.logo {
+  font-family: Cambria, Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.nav-toggle {
+  font: inherit;
+  font-weight: bold;
+  color: #1F3864;
+  background-color: #CADCFC;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.main-nav a {
+  color: #FFFFFF;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 0;
+}
+
+.hero-date {
+  font-weight: bold;
+  color: #4A5F8C;
+}
+
+.banner {
+  display: block;
+  margin: 16px 0;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 2px solid #1F3864;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #1F3864;
+  color: #FFFFFF;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #1F3864;
+}
+
+.track {
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+  padding: 20px;
+}
+
+.track h3 {
+  margin-top: 0;
+}
+
+.schedule-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #FFFFFF;
+  border: 3px solid #1F3864;
+}
+
+.schedule-list li {
+  padding: 12px 16px;
+  border-bottom: 1px solid #CADCFC;
+}
+
+.schedule-list li:last-child {
+  border-bottom: 0;
+}
+
+.time {
+  font-weight: bold;
+}
+
+.tile {
+  margin: 0;
+  background-color: #FFFFFF;
+  border: 2px solid #1F3864;
+}
+
+.tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tile figcaption {
+  text-align: center;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.register {
+  text-align: center;
+}
+
+.sponsor {
+  background-color: #FFFFFF;
+  border: 2px dashed #4A5F8C;
+  padding: 10px 16px;
+  font-weight: bold;
+}
+
+.site-footer {
+  background-color: #1E2761;
+  color: #CADCFC;
+  text-align: center;
+  padding: 24px;
+}
+
+
+/* ==========================================================
+   PART 1: FLEXBOX OR GRID? (review)
+   Write your choice in each comment, then build it.
+   ========================================================== */
+
+/* L1: Track cards              My choice: ________ */
+
+
+/* L2: Schedule rows            My choice: ________ */
+
+
+/* L3: Past winners gallery     My choice: ________ */
+
+
+/* L4: Sponsor row              My choice: ________ */
+
+
+/* ==========================================================
+   PART 2: RESPONSIVE DESIGN
+   ========================================================== */
+
+/* M1: Flexible images */
+
+
+/* M2: Track cards, mobile-first */
+
+
+/* M3: Gallery, mobile-first */
+
+
+/* ==========================================================
+   PART 3: NAVIGATION
+   ========================================================== */
+
+/* N1: Header bar */
+
+
+/* N2: Menu links */
+
+
+/* N3: Current page */
+
+
+/* N4: Hide the menu until it's opened (JavaScript goes in js/nav.js) */
+
+
+/* N5: Desktop navigation */
+
+
+/* ==========================================================
+   STRETCH (only after everything above is done and pushed)
+   ========================================================== */
+
+/* S1: Sticky header */
+
